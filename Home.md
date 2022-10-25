@@ -11,6 +11,8 @@ for global chatting:
     Create an account if not 
     Extract ngrok.rar
     Add Authtoken to the ngrok.exe 
+![image](https://user-images.githubusercontent.com/90102314/197814229-d488c0a6-3616-4eb2-a1a9-b6837f058e48.png)
+
     Run this command "ngrok tcp 8080"
 
 ![image](https://user-images.githubusercontent.com/90102314/197813659-f1eb159f-350c-4a62-8fd0-7bfdcbac15dc.png)
